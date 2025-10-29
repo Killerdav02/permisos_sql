@@ -1,5 +1,5 @@
--- Active: 1760719758384@@127.0.0.1@3309@ecommerce_zapatos
--- SELECT user, host, plugin FROM mysql.user;
+-- Active: 1760720034615@@127.0.0.1@3309@ecommerce_zapatos
+
 
 CREATE USER 'vendedor'@'%' IDENTIFIED BY 's3gur4.';
 CREATE USER 'vendedor1'@'%' IDENTIFIED WITH caching_sha2_password  BY 's3gur4.';

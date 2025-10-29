@@ -1,7 +1,8 @@
--- Active: 1760719758384@@127.0.0.1@3309@ecommerce_zapatos
-DROP DATABASE IF EXISTS `ecommerce_zapatos`;
-CREATE DATABASE IF NOT EXISTS `ecommerce_zapatos`;
-USE `ecommerce_zapatos`;
+-- Active: 1760720034615@@127.0.0.1@3309@ecommerce_zapatos
+
+DROP DATABASE IF EXISTS ecommerce_zapatos;
+CREATE DATABASE IF NOT EXISTS ecommerce_zapatos;
+USE ecommerce_zapatos;
 
 
 CREATE TABLE `Usuarios` (
